@@ -1,1 +1,7 @@
+numpy
+opencv-python
+matplotlib
+face-recognition
+scikit-learn
+tqdm
 
